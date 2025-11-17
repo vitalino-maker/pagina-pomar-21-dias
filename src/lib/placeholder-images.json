@@ -1,0 +1,94 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-orchard",
+      "description": "Fundo com folhas verdes",
+      "imageUrl": "https://i.imgur.com/0ANut62.png",
+      "imageHint": "folhas verdes"
+    },
+    {
+      "id": "product-guide-cover",
+      "description": "Capa do guia Pomar 21 dias",
+      "imageUrl": "https://i.imgur.com/xgUUNYu.png",
+      "imageHint": "ebook cover"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Lurdes",
+      "imageUrl": "https://i.imgur.com/hJM6Qe6.jpeg",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Marcelo",
+      "imageUrl": "https://i.imgur.com/ZRntoT0.jpeg",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Jéssica",
+      "imageUrl": "https://i.imgur.com/jPL639n.jpeg",
+      "imageHint": "woman garden"
+    },
+    {
+      "id": "testimonial-4",
+      "description": "Érica",
+      "imageUrl": "https://i.imgur.com/ZbOc3v2.jpeg",
+      "imageHint": "woman with children"
+    },
+    {
+      "id": "testimonial-plant-1",
+      "description": "A plant full of fruits in a backyard.",
+      "imageUrl": "https://i.imgur.com/IKYFiZk.png",
+      "imageHint": "fruit plant"
+    },
+    {
+      "id": "testimonial-plant-2",
+      "description": "A plant full of fruits in a backyard.",
+      "imageUrl": "https://i.imgur.com/VZSiMj3.png",
+      "imageHint": "fruit plant"
+    },
+    {
+      "id": "testimonial-plant-3",
+      "description": "A plant with fruits in a pot.",
+      "imageUrl": "https://i.imgur.com/IPCthPg.png",
+      "imageHint": "fruit plant"
+    },
+    {
+      "id": "testimonial-plant-4",
+      "description": "A plant with watermelons.",
+      "imageUrl": "https://i.imgur.com/uD0xjD8.jpeg",
+      "imageHint": "watermelon plant"
+    },
+    {
+      "id": "bonus-1",
+      "description": "An image for a calendar of fruits.",
+      "imageUrl": "https://images.unsplash.com/photo-1651893565705-05f830e12198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmcnVpdCUyMGNhbGVuZGFyfGVufDB8fHx8MTc2MjM1NjA3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fruit calendar"
+    },
+    {
+      "id": "bonus-2",
+      "description": "An image representing secrets for accelerated growth.",
+      "imageUrl": "https://images.unsplash.com/photo-1594153656923-38a53d6198c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhY2NlbGVyYXRlZCUyMGdyb3d0aHxlbnwwfHx8fDE3NjIzNTYwNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "accelerated growth"
+    },
+    {
+      "id": "bonus-3",
+      "description": "An image for a checklist.",
+      "imageUrl": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGVja2xpc3R8ZW58MHx8fHwxNzYyMjY5MTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "checklist"
+    },
+    {
+      "id": "bonus-4",
+      "description": "An image for perfect soil in pots.",
+      "imageUrl": "https://images.unsplash.com/photo-1667224695106-fbe939c69f6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb3R0aW5nJTIwc29pbHxlbnwwfHx8fDE3NjIyNjYwMTZ8MA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "potting soil"
+    },
+    {
+      "id": "frustrated-gardener",
+      "description": "Frustrated gardener looking at a leafless plant.",
+      "imageUrl": "https://i.imgur.com/8ER1L2r.png",
+      "imageHint": "frustrated woman"
+    }
+  ]
+}
